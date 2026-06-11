@@ -4,9 +4,9 @@ use super::register_tool;
 use crate::tool_registry::{Tool, ToolId}; // ToolId is no longer used but kept for compatibility
 
 #[derive(Default)]
-pub struct Node-redTool;
+pub struct NodeRedTool;
 
-impl Tool for Node-redTool {
+impl Tool for NodeRedTool {
     fn execute(&self, args: &[String]) -> Result<String, String> {
         let mock_path = std::env::var("MOCK_BIN_PATH").unwrap_or_else(|_| "mock_tool.bat".to_string());
         let output = std::process::Command::new(mock_path)
@@ -22,8 +22,8 @@ impl Tool for Node-redTool {
     }
 }
 
-impl Node-redTool {
+impl NodeRedTool {
     pub fn register() {
-        register_tool!(Node-redTool, "Node-RED");
+        register_tool!(NodeRedTool, "Node-RED");
     }
 }

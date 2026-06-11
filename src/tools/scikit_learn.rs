@@ -4,9 +4,9 @@ use super::register_tool;
 use crate::tool_registry::{Tool, ToolId}; // ToolId is no longer used but kept for compatibility
 
 #[derive(Default)]
-pub struct Scikit-learnTool;
+pub struct ScikitLearnTool;
 
-impl Tool for Scikit-learnTool {
+impl Tool for ScikitLearnTool {
     fn execute(&self, args: &[String]) -> Result<String, String> {
         let mock_path = std::env::var("MOCK_BIN_PATH").unwrap_or_else(|_| "mock_tool.bat".to_string());
         let output = std::process::Command::new(mock_path)
@@ -22,8 +22,8 @@ impl Tool for Scikit-learnTool {
     }
 }
 
-impl Scikit-learnTool {
+impl ScikitLearnTool {
     pub fn register() {
-        register_tool!(Scikit-learnTool, "scikit-learn");
+        register_tool!(ScikitLearnTool, "scikit-learn");
     }
 }

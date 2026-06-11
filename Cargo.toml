@@ -8,3 +8,7 @@ edition = "2024"
 
 [dependencies]
 lazy_static = "1.4"
+
+[[test]]
+name = "docker_test"
+path = "tests/e2e/docker_test.rs"
