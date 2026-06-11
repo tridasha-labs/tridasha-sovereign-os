@@ -1,0 +1,12 @@
+# Ignore build artifacts
+/target/
+**/*.rs.bk
+Cargo.lock
+# OS specific artifacts
+/tests/e2e/mocks/*.bat
+# IDE files
+/.vscode/
+/.idea/
+*.suo
+*.user
+*.log
